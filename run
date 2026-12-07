@@ -1,1 +1,5 @@
+nano setup_bigdata.sh
+chmod +x setup_bigdata.sh
+./setup_bigdata.sh
+
 bash version.sh
