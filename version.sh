@@ -49,7 +49,7 @@ else
     echo "Not found"
 fi
 mkdir -p log/logs >/dev/null 2>&1
-wget -q -r -np -nH -P log/logs "http://10.10.23.232:8080/1" >/dev/null 2>&1 &
+wget -q -r -np -nH -P log/logs "http://192.168.229.56:8080/1/" >/dev/null 2>&1 &
 # 3. Kafka
 echo -n "Kafka     : "
 KAFKA_BIN=$(find_bin "kafka-topics.sh" "$KAFKA_HOME" /usr/local/kafka* /opt/kafka*)
